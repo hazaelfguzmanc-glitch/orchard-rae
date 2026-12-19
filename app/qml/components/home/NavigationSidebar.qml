@@ -153,7 +153,7 @@ Item {
                 anchors.verticalCenter: parent.verticalCenter
                 opacity: root.labelOpacity
                 visible: opacity > 0
-                text: "Orchard"
+                text: "Nebula"
                 color: "#f1eee7"
                 font.family: "Inter"
                 font.pixelSize: 25
